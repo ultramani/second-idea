@@ -1,0 +1,9 @@
+Copyright © 2026 Mani Victor Patel Bentz
+
+All rights reserved.
+
+This source code is publicly available for viewing and educational/reference
+purposes only.
+
+You may not copy, modify, distribute, sublicense, or use this code, in whole
+or in part, without explicit written permission from the copyright holder.
